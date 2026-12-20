@@ -95,7 +95,7 @@ the work:
 ## The data
 
 `salaries.csv` — 57,194 rows, 11 columns, no missing values, covering 2020 to 2024. From
-a survey hosted by an HR consultancy, provided with the DataCamp project.
+a survey hosted by an HR consultancy, provided with the DataCamp competition.
 
 ## Running it
 
